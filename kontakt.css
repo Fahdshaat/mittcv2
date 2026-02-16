@@ -1,0 +1,79 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    min-height: 600px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    background: linear-gradient(
+        to bottom,
+        #6B7F81,
+        #B0BCBD,
+        #F4F9FA
+    );
+
+    color: #2e4c50;
+    padding: 50px 20px;
+}
+
+a {
+    text-decoration: none;
+}
+
+nav a.active {
+    text-decoration: underline;
+}
+
+/* Detta är mina rubriker för min hemsida */
+
+h1 {
+    font-size: 60px;
+    color: rgb(255, 255, 255);
+    margin-bottom: 40px;
+}
+
+
+h3 {
+    font-size: 36px;
+    margin: 0;
+}
+
+/* Detta är navigerinsgältet (det som finns längst upp på hemsidan) */
+nav {
+    display: flex;
+    gap: 30px;
+    padding: 10px 50px;
+    background: rgba(106, 106, 106, 0.8);
+    border-radius: 25px;
+}
+
+nav a {
+    color: #eaeaea;
+    font-weight: bold;
+}
+
+.kontakta {
+    display: flex;
+    gap: 80px;
+    margin-top: 40px;
+}
+
+
+
+ h2 {
+    font-size: 20px;
+    margin-bottom: 20px;
+    
+}
+
+input {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 15px;
+    border: 1px solid #2e4c50;
+    background-color: transparent;
+    color: #ffffff;
+    
+}
